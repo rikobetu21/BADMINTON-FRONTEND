@@ -1,0 +1,151 @@
+.detail-container {
+
+    max-width: 700px;
+
+    margin: 50px auto;
+
+    padding: 20px;
+
+}
+
+.detail-card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+
+}
+
+.detail-card h1 {
+
+    text-align: center;
+
+    color: #2F4632;
+
+    margin-bottom: 35px;
+
+}
+
+.detail-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+}
+
+.detail-item svg {
+
+    color: #4CAF50;
+
+    margin-top: 3px;
+
+}
+
+.detail-item label {
+
+    font-weight: bold;
+
+    color: #777;
+
+}
+
+.detail-item p {
+
+    margin-top: 6px;
+
+    font-size: 17px;
+
+    color: #2F4632;
+
+}
+
+.detail-card hr {
+
+    margin: 30px 0;
+
+    border: none;
+
+    border-top: 1px solid #ddd;
+
+}
+
+.detail-card h2 {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #2F4632;
+
+}
+
+.detail-card h2 svg {
+
+    color: #4CAF50;
+
+}
+
+.facility-item {
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #eee;
+
+}
+
+.empty {
+
+    color: #999;
+
+    font-style: italic;
+
+}
+
+.back-btn {
+
+    width: 100%;
+
+    margin-top: 35px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #4CAF50;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+.back-btn:hover {
+
+    background: #388E3C;
+
+}
+
+.loading {
+
+    text-align: center;
+
+    margin-top: 80px;
+
+}
